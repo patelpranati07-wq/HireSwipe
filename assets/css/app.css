@@ -1,0 +1,57 @@
+/* HireSwipe — refreshed "Coastal Ink" identity */
+:root {
+  --bg: #f2f7f5 !important;
+  --panel: #ffffff !important;
+  --panel-2: #f7fbf9 !important;
+  --border: #d8e6e0 !important;
+  --text: #17332f !important;
+  --muted: #6b817b !important;
+  --amber: #e36f52 !important;
+  --teal: #168b79 !important;
+  --red: #c84f55 !important;
+  --brand: #168b79 !important;
+  --shadow: 0 18px 50px rgba(20, 65, 55, .09) !important;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--bg) !important; color: var(--text) !important; }
+a { transition: color .18s ease, background .18s ease, border-color .18s ease; }
+button, input, select, textarea { font-family: inherit; }
+:focus-visible { outline: 3px solid rgba(22,139,121,.25); outline-offset: 2px; }
+.topbar, header.topbar { background: rgba(255,255,255,.96) !important; border-bottom: 1px solid var(--border) !important; box-shadow: 0 4px 20px rgba(20,65,55,.04); }
+.brand, .wordmark { color: #17332f !important; letter-spacing: -.045em; }
+.brand span, .wordmark span { color: var(--amber) !important; }
+.subnav { background: #fff !important; border-color: var(--border) !important; }
+.subnav a { color: var(--muted) !important; }
+.subnav a.active, .subnav a:hover { color: var(--brand) !important; }
+.subnav a.active { border-bottom-color: var(--amber) !important; }
+.panel, .stat, .tile, .swipe-card, .card { background: var(--panel) !important; border-color: var(--border) !important; box-shadow: var(--shadow); color: var(--text) !important; }
+.page-head h1, h1, h2, h3, .panel h2 { color: var(--text); letter-spacing: -.035em; }
+.page-head p, .sub, .muted, .field label, .stat .label { color: var(--muted) !important; }
+.btn-primary, .btn-search, button[type=submit], .auth-card button { background: linear-gradient(135deg,#168b79,#116b60) !important; color: #fff !important; border: 0 !important; box-shadow: 0 8px 18px rgba(22,139,121,.18); }
+.btn-primary:hover, .btn-search:hover, button[type=submit]:hover, .auth-card button:hover { filter: brightness(1.06); transform: translateY(-1px); }
+.btn-ghost, .icon-btn, .profile-btn { background: #fff !important; color: #31544d !important; border-color: var(--border) !important; }
+.btn-ghost:hover, .icon-btn:hover, .profile-btn:hover { border-color: #e9a18d !important; color: #c85e45 !important; }
+.badge { background: var(--amber) !important; color: #fff !important; }
+.dropdown { background: #fff !important; border-color: var(--border) !important; box-shadow: 0 18px 48px rgba(20,65,55,.14) !important; }
+.menu-link:hover, .notif-link:hover { background: #eef8f4 !important; color: var(--brand) !important; }
+input:not([type=checkbox]):not([type=radio]), select, textarea, .field input, .field select, .field textarea, .input-wrap input, .filterbar select { background: #fff !important; color: #17332f !important; border-color: #d3e2dc !important; }
+input::placeholder, textarea::placeholder { color: #91a49e !important; }
+input:focus, select:focus, textarea:focus { border-color: #55aa98 !important; box-shadow: 0 0 0 4px rgba(22,139,121,.09); outline: 0; }
+.error { background: #fff0ed !important; border-color: #f4c9bf !important; color: #a33b2b !important; }
+.success { background: #eaf8f1 !important; border-color: #bfe8d4 !important; color: #176b55 !important; }
+.flash, .toast { background: #fff !important; color: var(--text) !important; border-color: var(--border) !important; box-shadow: var(--shadow); }
+.brand-pane { background: radial-gradient(620px 480px at 78% 18%,rgba(227,111,82,.25),transparent 60%),radial-gradient(520px 420px at 12% 90%,rgba(48,180,151,.22),transparent 60%),linear-gradient(145deg,#123b37,#1d6258) !important; border-right: 0 !important; }
+.brand-pane .wordmark, .brand-pane .pitch h1 { color: #fff !important; }
+.brand-pane .pitch p, .brand-pane .foot-note { color: #c9e3da !important; }
+.brand-pane .card { background: rgba(255,255,255,.11) !important; border-color: rgba(255,255,255,.23) !important; color: #fff !important; backdrop-filter: blur(10px); }
+.brand-pane .card .title { color: #fff !important; }
+.brand-pane .card.front { border-color: rgba(244,166,139,.75) !important; }
+.form-pane { background: #f2f7f5 !important; }
+.form-card, .wrap { color: var(--text); }
+.form-card h2, .wrap h1 { color: var(--text) !important; }
+.form-card .sub { color: var(--muted) !important; }
+body > header:not(.topbar) { background: #fff !important; border-bottom: 1px solid var(--border) !important; }
+body > header:not(.topbar) a { color: var(--brand) !important; }
+.stat .value { color: var(--text) !important; }
+@media (max-width:860px) { .brand-pane { display:none !important; } .form-pane { min-height:100vh; padding:28px 20px !important; } }
+@media (max-width:600px) { .page { padding-left:16px !important; padding-right:16px !important; } .panel { padding:18px !important; } .grid { grid-template-columns:1fr !important; } }
